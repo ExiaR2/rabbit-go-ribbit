@@ -1,2 +1,2 @@
-# Bugs Bunny Site. Don't steal plzzzzzzzz
+# Bugs Bunny Site. Don't steal plzzzzzzzz.
 My website.
